@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="F_VQC2xKA_CjgSg8JD61">
+    <mxGraphModel dx="1178" dy="658" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yLnPsdbRGE-mHNyXseNG-12" edge="1" parent="1" source="5fkPOLPBhUxm1nR94xXP-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="yLnPsdbRGE-mHNyXseNG-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5fkPOLPBhUxm1nR94xXP-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Inicio" vertex="1">
+          <mxGeometry height="80" width="80" x="374" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="5fkPOLPBhUxm1nR94xXP-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Fin" vertex="1">
+          <mxGeometry height="80" width="80" x="374" y="614.5" as="geometry" />
+        </mxCell>
+        <mxCell id="yLnPsdbRGE-mHNyXseNG-9" edge="1" parent="1" source="yLnPsdbRGE-mHNyXseNG-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="yLnPsdbRGE-mHNyXseNG-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yLnPsdbRGE-mHNyXseNG-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="medida_pulg = medida_cms x tasa_conversion" vertex="1">
+          <mxGeometry height="60" width="139" x="344" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="yLnPsdbRGE-mHNyXseNG-6" edge="1" parent="1" source="yLnPsdbRGE-mHNyXseNG-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="yLnPsdbRGE-mHNyXseNG-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yLnPsdbRGE-mHNyXseNG-3" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="Ingrese medida_cms" vertex="1">
+          <mxGeometry height="60" width="146" x="341" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="yLnPsdbRGE-mHNyXseNG-10" edge="1" parent="1" source="yLnPsdbRGE-mHNyXseNG-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="5fkPOLPBhUxm1nR94xXP-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yLnPsdbRGE-mHNyXseNG-8" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="Mostrar medida_pulg" vertex="1">
+          <mxGeometry height="60" width="146" x="340" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="yLnPsdbRGE-mHNyXseNG-13" edge="1" parent="1" source="yLnPsdbRGE-mHNyXseNG-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="yLnPsdbRGE-mHNyXseNG-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yLnPsdbRGE-mHNyXseNG-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Definimos la tasa_conversion" vertex="1">
+          <mxGeometry height="60" width="150" x="340" y="170" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
